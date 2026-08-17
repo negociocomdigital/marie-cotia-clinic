@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
-import logo from "@/assets/logo.png";
 import heroBg from "@/assets/hero-podologia.jpg";
 import heroVideo from "@/assets/hero-video-v3.mp4.asset.json";
 
@@ -24,14 +23,6 @@ export const Hero = () => {
 
       
       <div className="container relative z-10 px-4 mx-auto text-center">
-        <div className="flex justify-center mb-8 animate-fade-in">
-          <img 
-            src={logo} 
-            alt="Centro de Podologia Marie - Logo" 
-            className="h-40 w-40 md:h-44 md:w-44 object-contain animate-float drop-shadow-[0_18px_35px_hsl(var(--foreground)/0.12)]"
-          />
-        </div>
-        
         <h1 className="mb-6 text-[2.6rem] leading-[1.05] md:text-6xl font-semibold text-foreground animate-fade-in [animation-delay:200ms] opacity-0 [animation-fill-mode:forwards]">
           Cuidados especializados<br />
           <span className="italic text-primary">para seus pés</span>

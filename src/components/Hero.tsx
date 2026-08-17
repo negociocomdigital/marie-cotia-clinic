@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import logo from "@/assets/logo.png";
 import heroBg from "@/assets/hero-podologia.jpg";
-import heroVideo from "@/assets/hero-video-v2.mp4.asset.json";
+import heroVideo from "@/assets/hero-video-v3.mp4.asset.json";
 
 export const Hero = () => {
   return (

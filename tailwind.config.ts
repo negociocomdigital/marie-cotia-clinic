@@ -114,16 +114,10 @@ export default {
         },
         "whatsapp-bounce": {
           "0%, 100%": {
-            transform: "translateY(0) rotate(0deg)",
-          },
-          "25%": {
-            transform: "translateY(-10px) rotate(2deg)",
+            transform: "translateY(0)",
           },
           "50%": {
-            transform: "translateY(0) rotate(0deg)",
-          },
-          "75%": {
-            transform: "translateY(-10px) rotate(-2deg)",
+            transform: "translateY(-7px)",
           },
         },
         "whatsapp-pulse": {
@@ -157,7 +151,7 @@ export default {
         "float": "float 3s ease-in-out infinite",
         "whatsapp-pulse": "whatsapp-pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
         "attention-bounce": "attention-bounce 3.5s ease-in-out infinite",
-        "whatsapp-bounce": "whatsapp-bounce 2.5s ease-in-out infinite",
+        "whatsapp-bounce": "whatsapp-bounce 5s ease-in-out infinite",
       },
       backgroundImage: {
         "gradient-primary": "var(--gradient-primary)",

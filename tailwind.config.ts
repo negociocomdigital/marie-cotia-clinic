@@ -141,7 +141,7 @@ export default {
         "fade-in": "fade-in 0.6s ease-out forwards",
         "slide-in-left": "slide-in-left 0.6s ease-out forwards",
         "float": "float 3s ease-in-out infinite",
-        "whatsapp-pulse": "whatsapp-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "whatsapp-pulse": "whatsapp-pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
         "attention-bounce": "attention-bounce 3.5s ease-in-out infinite",
       },
       backgroundImage: {

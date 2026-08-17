@@ -7,6 +7,8 @@ export const WhatsAppButton = () => {
       className="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 rounded-full bg-[#25D366] pl-4 pr-5 py-3 text-white shadow-[0_12px_32px_-10px_rgba(37,211,102,0.55)] transition-all duration-300 hover:bg-[#20BD5A] hover:scale-105 hover:shadow-[0_16px_40px_-10px_rgba(37,211,102,0.65)] group"
       aria-label="Fale no WhatsApp"
     >
+      {/* Efeito de pulso sutil ao redor do botão */}
+      <span className="absolute inset-0 rounded-full bg-[#25D366] animate-whatsapp-pulse" aria-hidden="true" />
       <svg
         className="relative h-6 w-6 shrink-0 transition-transform duration-300 group-hover:scale-110"
         viewBox="0 0 24 24"

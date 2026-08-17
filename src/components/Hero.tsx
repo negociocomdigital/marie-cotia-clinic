@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import logo from "@/assets/logo.png";
 import heroBg from "@/assets/hero-podologia.jpg";
-import heroVideo from "@/assets/hero-video.mp4.asset.json";
+import heroVideo from "@/assets/hero-video-v2.mp4.asset.json";
 
 export const Hero = () => {
   return (
@@ -18,7 +18,8 @@ export const Hero = () => {
       >
         <source src={heroVideo.url} type="video/mp4" />
       </video>
-      <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/92 to-background/75" />
+      <div className="absolute inset-0 bg-gradient-to-r from-background/85 via-background/70 to-background/40" />
+
       <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
 
       

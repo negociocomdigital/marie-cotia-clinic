@@ -6,7 +6,7 @@ import heroVideo from "@/assets/hero-video-v3.mp4.asset.json";
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-8 texture-soft">
+    <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-28 md:pt-24 texture-soft">
       <video
         className="absolute inset-0 h-full w-full object-cover"
         autoPlay

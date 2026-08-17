@@ -41,7 +41,7 @@ const testimonials = [
 
 export const Testimonials = () => {
   return (
-    <section className="py-24 bg-background">
+    <section id="depoimentos" className="py-24 bg-background">
       <div className="container px-4 mx-auto">
         <div className="text-center mb-14">
           <span className="eyebrow mb-4">Depoimentos</span>

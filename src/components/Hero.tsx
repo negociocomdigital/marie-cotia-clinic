@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import heroBg from "@/assets/hero-podologia.jpg";
-import heroVideo from "@/assets/hero-video-v3.mp4.asset.json";
 
 export const Hero = () => {
   return (
@@ -15,7 +14,7 @@ export const Hero = () => {
         poster={heroBg}
         aria-hidden="true"
       >
-        <source src={heroVideo.url} type="video/mp4" />
+        <source src="/media/hero-video.mp4" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-r from-background/85 via-background/70 to-background/40" />
 

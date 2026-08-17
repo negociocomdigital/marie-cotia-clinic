@@ -2,16 +2,25 @@ import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import logo from "@/assets/logo.png";
 import heroBg from "@/assets/hero-podologia.jpg";
+import heroVideo from "@/assets/hero-video.mp4.asset.json";
 
 export const Hero = () => {
   return (
     <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-8 texture-soft">
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBg})` }}
-      />
+      <video
+        className="absolute inset-0 h-full w-full object-cover"
+        autoPlay
+        muted
+        loop
+        playsInline
+        poster={heroBg}
+        aria-hidden="true"
+      >
+        <source src={heroVideo.url} type="video/mp4" />
+      </video>
       <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/92 to-background/75" />
       <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
+
       
       <div className="container relative z-10 px-4 mx-auto text-center">
         <div className="flex justify-center mb-8 animate-fade-in">

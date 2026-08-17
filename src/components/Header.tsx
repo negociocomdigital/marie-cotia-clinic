@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { Menu, X, MessageCircle } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 const links = [
   { label: "Serviços", href: "#servicos" },
@@ -65,7 +66,7 @@ export const Header = () => {
               className="hidden sm:inline-flex rounded-full bg-gradient-primary hover:opacity-95 shadow-elegant px-6"
             >
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-                <MessageCircle className="mr-2 h-4 w-4" />
+                <WhatsAppIcon className="mr-2 h-4 w-4" />
                 Falar no WhatsApp
               </a>
             </Button>
@@ -96,7 +97,7 @@ export const Header = () => {
             ))}
             <Button asChild className="mt-2 rounded-full bg-gradient-primary hover:opacity-95">
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">
-                <MessageCircle className="mr-2 h-4 w-4" />
+                <WhatsAppIcon className="mr-2 h-4 w-4" />
                 Falar no WhatsApp
               </a>
             </Button>

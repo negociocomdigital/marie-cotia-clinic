@@ -117,7 +117,7 @@ export default {
             transform: "translateY(0)",
           },
           "50%": {
-            transform: "translateY(-7px)",
+            transform: "translateY(-5px)",
           },
         },
         "whatsapp-pulse": {

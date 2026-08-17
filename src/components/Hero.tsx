@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import heroBg from "@/assets/hero-podologia.jpg";
 import heroVideo from "@/assets/hero-video-v3.mp4.asset.json";
 
@@ -39,7 +39,7 @@ export const Hero = () => {
             asChild
           >
             <a href="https://wa.me/5511941101238?text=Vim%20do%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es" target="_blank" rel="noopener noreferrer">
-              <Phone className="mr-2 h-5 w-5" />
+              <MessageCircle className="mr-2 h-5 w-5" />
               Agende sua Avaliação Gratuita
             </a>
           </Button>

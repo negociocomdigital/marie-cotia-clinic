@@ -71,7 +71,7 @@ export const Contact = () => {
                   <h3 className="font-semibold mb-2">Horário de Atendimento</h3>
                   <div className="text-sm text-muted-foreground space-y-1">
                     <p>Segunda a Sexta: 9h às 18h</p>
-                    <p>Sábado: 9h às 14h</p>
+                    <p>Sábado: 8h às 16h</p>
                     <p>Domingo: Fechado</p>
                   </div>
                 </div>

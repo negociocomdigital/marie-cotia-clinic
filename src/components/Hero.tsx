@@ -14,7 +14,7 @@ export const Hero = () => {
         poster={heroBg}
         aria-hidden="true"
       >
-        <source src="/media/hero-video.mp4" type="video/mp4" />
+        <source src="/media/hero-video.mp4?v=20260817-2" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-r from-background/85 via-background/70 to-background/40" />
 

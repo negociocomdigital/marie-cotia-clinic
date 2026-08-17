@@ -126,6 +126,23 @@ export default {
             opacity: "0",
           },
         },
+        "attention-bounce": {
+          "0%, 100%": {
+            transform: "scale(1)",
+          },
+          "20%": {
+            transform: "scale(1.12)",
+          },
+          "40%": {
+            transform: "scale(1)",
+          },
+          "60%": {
+            transform: "scale(1.08)",
+          },
+          "80%": {
+            transform: "scale(1)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",

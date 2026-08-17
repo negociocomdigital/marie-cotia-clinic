@@ -130,17 +130,8 @@ export default {
           "0%, 100%": {
             transform: "scale(1)",
           },
-          "20%": {
-            transform: "scale(1.12)",
-          },
-          "40%": {
-            transform: "scale(1)",
-          },
-          "60%": {
+          "50%": {
             transform: "scale(1.08)",
-          },
-          "80%": {
-            transform: "scale(1)",
           },
         },
       },
@@ -151,7 +142,7 @@ export default {
         "slide-in-left": "slide-in-left 0.6s ease-out forwards",
         "float": "float 3s ease-in-out infinite",
         "whatsapp-pulse": "whatsapp-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
-        "attention-bounce": "attention-bounce 2.5s ease-in-out infinite",
+        "attention-bounce": "attention-bounce 3.5s ease-in-out infinite",
       },
       backgroundImage: {
         "gradient-primary": "var(--gradient-primary)",

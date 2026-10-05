@@ -14,8 +14,24 @@ const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    if (hash) return;
-    window.scrollTo({ top: 0, left: 0 });
+    if (!hash) {
+      window.scrollTo({ top: 0, left: 0 });
+      return;
+    }
+    // Âncora vinda de outra página: o conteúdo ainda está montando, então
+    // tentamos até a seção existir e compensamos a altura do menu fixo.
+    let tries = 0;
+    const id = window.setInterval(() => {
+      const el = document.querySelector(hash);
+      if (el) {
+        window.clearInterval(id);
+        const top = el.getBoundingClientRect().top + window.scrollY - 92;
+        window.scrollTo({ top: Math.max(top, 0), left: 0 });
+      } else if (++tries > 20) {
+        window.clearInterval(id);
+      }
+    }, 100);
+    return () => window.clearInterval(id);
   }, [pathname, hash]);
 
   return null;

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
@@ -6,6 +7,7 @@ import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 const links = [
   { label: "Serviços", href: "#servicos" },
+  { label: "Micose", href: "/micose" },
   { label: "Sobre", href: "#sobre" },
   { label: "Depoimentos", href: "#depoimentos" },
   { label: "Dúvidas", href: "#faq" },
@@ -18,6 +20,11 @@ const WHATSAPP =
 export const Header = () => {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  // Em outra página, os atalhos da home precisam voltar para "/" antes do âncora.
+  const resolve = (href: string) =>
+    href.startsWith("#") && pathname !== "/" ? `/${href}` : href;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -52,7 +59,7 @@ export const Header = () => {
             {links.map((l) => (
               <a
                 key={l.href}
-                href={l.href}
+                href={resolve(l.href)}
                 className="text-sm text-muted-foreground hover:text-primary transition-colors"
               >
                 {l.label}
@@ -88,7 +95,7 @@ export const Header = () => {
             {links.map((l) => (
               <a
                 key={l.href}
-                href={l.href}
+                href={resolve(l.href)}
                 onClick={() => setOpen(false)}
                 className="rounded-lg px-3 py-2 text-sm text-muted-foreground hover:bg-accent hover:text-primary"
               >

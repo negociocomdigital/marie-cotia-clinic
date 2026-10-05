@@ -375,6 +375,9 @@ const Micose = () => {
                 <img
                   src={consultaImg}
                   alt="Atendimento podológico no Centro de Podologia Marie"
+                  loading="lazy"
+                  width={1408}
+                  height={1104}
                   className="w-full h-auto object-cover"
                 />
               </div>

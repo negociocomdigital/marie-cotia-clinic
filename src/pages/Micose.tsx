@@ -173,7 +173,9 @@ const Micose = () => {
   usePageMeta();
 
   return (
-    <main className="min-h-screen bg-background">
+    <>
+      <Header />
+      <main className="min-h-screen bg-background">
       {/* HERO */}
       <section className="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden texture-soft">
         <img

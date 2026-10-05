@@ -17,6 +17,9 @@ import {
   X,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import heroBg from "@/assets/hero-podologia.jpg";
 import consultaImg from "@/assets/micose-consulta.jpg";
 
@@ -491,7 +494,10 @@ const Micose = () => {
           </div>
         </div>
       </section>
-    </main>
+      </main>
+      <Footer />
+      <WhatsAppButton />
+    </>
   );
 };
 

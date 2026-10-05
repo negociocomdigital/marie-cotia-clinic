@@ -195,8 +195,12 @@ const Micose = () => {
           </a>
 
           <div className="max-w-3xl">
-            <span className="eyebrow mb-5">Tratamento de Micose</span>
             <h1 className="text-[2.4rem] leading-[1.05] md:text-6xl font-semibold mb-6">
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-gradient-primary px-5 py-2 text-[1.05rem] font-bold uppercase tracking-[0.08em] text-primary-foreground shadow-elegant md:mb-6 md:px-7 md:py-3 md:text-2xl">
+                <ShieldCheck className="h-4 w-4 md:h-5 md:w-5" aria-hidden="true" />
+                Trate Fungos nas Unhas
+              </span>
+              <br />
               Micose não é só estética.
               <br />
               <span className="text-primary italic">

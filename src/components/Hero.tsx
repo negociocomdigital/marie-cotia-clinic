@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import heroBg from "@/assets/hero-podologia.jpg";
@@ -52,6 +53,17 @@ export const Hero = () => {
             <a href="#servicos">
               Conheça Nossos Serviços
             </a>
+          </Button>
+
+          <Button 
+            size="lg" 
+            variant="outline" 
+            className="rounded-full border border-primary/30 bg-background/60 text-foreground backdrop-blur-sm hover:bg-accent hover:text-primary text-base px-8 py-6"
+            asChild
+          >
+            <Link to="/micose">
+              Tratamento de Micose
+            </Link>
           </Button>
         </div>
         

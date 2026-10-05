@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import logo from "@/assets/logo.png";
 
 export const Footer = () => {
@@ -25,6 +26,11 @@ export const Footer = () => {
                 <a href="#servicos" className="opacity-80 transition-opacity hover:opacity-100 hover:underline underline-offset-4">
                   Nossos Serviços
                 </a>
+              </li>
+              <li>
+                <Link to="/micose" className="opacity-80 transition-opacity hover:opacity-100 hover:underline underline-offset-4">
+                  Tratamento de Micose
+                </Link>
               </li>
               <li>
                 <a href="#sobre" className="opacity-80 transition-opacity hover:opacity-100 hover:underline underline-offset-4">

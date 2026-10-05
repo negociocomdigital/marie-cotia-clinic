@@ -196,8 +196,8 @@ const Micose = () => {
 
           <div className="max-w-3xl">
             <h1 className="text-[2.4rem] leading-[1.05] md:text-6xl font-semibold mb-6">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-gradient-primary px-5 py-2 text-[1.05rem] font-bold uppercase tracking-[0.08em] text-primary-foreground shadow-elegant md:mb-6 md:px-7 md:py-3 md:text-2xl">
-                <ShieldCheck className="h-4 w-4 md:h-5 md:w-5" aria-hidden="true" />
+              <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-gradient-primary px-4 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-primary-foreground shadow-elegant md:mb-5 md:px-5 md:py-2 md:text-sm">
+                <ShieldCheck className="h-3.5 w-3.5 md:h-4 md:w-4" aria-hidden="true" />
                 Trate Fungos nas Unhas
               </span>
               <br />
